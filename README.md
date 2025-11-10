@@ -202,7 +202,4 @@ Deploy ke layanan cloud seperti Render atau Railway.
 Setelah kamu buat file baru bernama `README.md` (di folder yang sama dengan `app.js` dan `package.json`),  
 ➡️ **tempel semua isi di atas**,  
 ➡️ **tekan Ctrl + S**,  
-dan selesai 🎉  
-
-Mau aku bantu buatkan juga **tabel hasil pengujian CRUD (hasil nyata dari Postman)** biar bisa kamu salin ke laporan PDF UTS?
 
